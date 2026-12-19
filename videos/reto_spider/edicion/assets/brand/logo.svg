@@ -1,0 +1,22 @@
+<svg width="600" height="600" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- Badge de marca: la misma composición que el ícono de la app
+     (assets/icon/logo.png) — fondo carbón redondeado y la marca de
+     logo_wordmark.svg centrada al 78% del lado, en tinta clara.
+     Lo usan el SplashScreen de Dart y las pantallas de auth. Si cambia
+     la marca, se regenera desde logo_wordmark.svg: el grupo de abajo son
+     sus trazos tal cual, con el transform que los centra (la tinta del
+     wordmark ocupa x 1457.87–19027.33, y 7490.22–11816.07 en su
+     viewBox; 468/17569.46 = 0.026637 es el 78% de 600). -->
+<rect width="600" height="600" rx="120" fill="#101012"/>
+<g fill="#FAFAFA" fill-rule="evenodd" transform="translate(300 300) scale(0.026637) translate(-10242.6 -9653.145)">
+  <rect x="2893.99" y="7490.22" width="667.53" height="4325.85" rx="240" ry="255.56"/>
+  <rect x="2057" y="8013.89" width="667.53" height="3278.51" rx="240" ry="193.69"/>
+  <rect x="1457.87" y="8983.27" width="449.3" height="1339.76" rx="161.54" ry="79.15"/>
+  <rect x="16923.68" y="7490.22" width="667.53" height="4325.85" rx="240" ry="255.56"/>
+  <rect x="17760.67" y="8013.89" width="667.53" height="3278.51" rx="240" ry="193.69"/>
+  <rect x="18578.03" y="8983.27" width="449.3" height="1339.76" rx="161.54" ry="79.15"/>
+  <rect x="9492.93" y="7697.51" width="767.11" height="3911.27" rx="385.8" ry="323.23"/>
+  <path d="M5755.91 10080l2786.43 0c221.25,0 402.27,-181.01 402.27,-402.26l0 -288.99c0,-62.31 -50.98,-113.28 -113.29,-113.28l-3077.13 0 -0.01 -4.69c21.97,-419.26 308.96,-705.12 736.75,-718.91l2055.99 0c221.24,0 402.26,-181.01 402.26,-402.26l0 -288.99c0,-62.31 -50.98,-113.28 -113.27,-113.28l-2426.67 0 -2.9 0 0 0.02c-765.76,-5.19 -1388.16,701.8 -1461.24,1526.41l-1176.97 -1.44 -0.47 801.89 1177.84 2.95 0 1399.41c0,62.31 50.97,113.28 113.28,113.28l288.99 0c221.25,0 402.26,-181.01 402.26,-402.26l0 -1107.4 5.88 0.02 0 -0.22z"/>
+  <path d="M12144.82 7737.22l2094.56 0c740.78,0 1346.86,606.08 1346.86,1346.87l0 193.01 1137.36 0 0 791.76 -1137.36 0 0 190.89c0,740.79 -606.08,1346.87 -1346.86,1346.87l-2094.56 0c-740.78,0 -1346.86,-606.08 -1346.86,-1346.87l0 -1175.66c0,-740.79 606.08,-1346.87 1346.86,-1346.87zm-16.89 820.22l2128.34 0c319,0 580,261 580,580l0 1068.96c0,319 -261,580 -580,580l-2128.34 0c-319,0 -580,-261 -580,-580l0 -1068.96c0,-319 261,-580 580,-580z"/>
+</g>
+</svg>

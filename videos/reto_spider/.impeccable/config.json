@@ -1,0 +1,53 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "edicion_es/compositions/comida.html"
+        ],
+        "createdAt": "2026-12-09T07:35:44.693Z",
+        "reason": "Claude: video emphasis on the result/label in the brand glow colour (#1F94EA = --color-glow in fio-web)"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "edicion_es/compositions/busca.html"
+        ],
+        "createdAt": "2026-12-09T07:35:45.588Z",
+        "reason": "Claude: video emphasis on the result/label in the brand glow colour (#1F94EA = --color-glow in fio-web)"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "edicion_en/compositions/comida.html"
+        ],
+        "createdAt": "2026-12-09T07:35:46.524Z",
+        "reason": "Claude: video emphasis on the result/label in the brand glow colour (#1F94EA = --color-glow in fio-web)"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "edicion_en/compositions/busca.html"
+        ],
+        "createdAt": "2026-12-09T07:35:47.413Z",
+        "reason": "Claude: video emphasis on the result/label in the brand glow colour (#1F94EA = --color-glow in fio-web)"
+      },
+      {
+        "rule": "overused-font",
+        "value": "*",
+        "files": [
+          "edicion/index.html"
+        ],
+        "createdAt": "2026-12-09T07:47:23.680Z",
+        "reason": "Claude: edicion/index.html is the unused hyperframes init stub (Inter); the videos use the brand's Plus Jakarta Sans, same as the Fio app and web"
+      }
+    ]
+  }
+}

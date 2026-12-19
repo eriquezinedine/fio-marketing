@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <radialGradient id="g" cx="540" cy="960" r="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1A1B21"/>
+      <stop offset="1" stop-color="#07080D"/>
+    </radialGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="#07080D"/>
+  <circle cx="540" cy="960" r="620" fill="url(#g)"/>
+  <circle cx="540" cy="960" r="470" fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="4"/>
+  <g transform="translate(270.0 690.0) scale(2.7)">
+      <path d="M88,42 C99.2,100.8 99.2,100.8 158,112 C99.2,123.2 99.2,123.2 88,182 C76.8,123.2 76.8,123.2 18,112 C76.8,100.8 76.8,100.8 88,42 Z" fill="#FAFAFA"/>
+      <path d="M154,18 C158.8,43.2 158.8,43.2 184,48 C158.8,52.8 158.8,52.8 154,78 C149.2,52.8 149.2,52.8 124,48 C149.2,43.2 149.2,43.2 154,18 Z" fill="#1F94EA"/>
+      <circle cx="160" cy="150" r="9" fill="#1F94EA" opacity="0.7"/>
+  </g>
+</svg>

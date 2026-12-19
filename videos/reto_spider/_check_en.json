@@ -1,0 +1,472 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 22,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"b-fondo0\"> has data-start=\"0.05\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#b-fondo0",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\busca.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"0.05\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"b-fondo1\"> has data-start=\"5.17\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#b-fondo1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\busca.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"5.17\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"b-cut0\"> has data-start=\"0.05\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#b-cut0",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\busca.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"0.05\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"b-cut1\"> has data-start=\"5.17\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#b-cut1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\busca.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"5.17\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"b-app0\"> has data-start=\"0.3\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#b-app0",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\busca.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"0.3\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"b-app1\"> has data-start=\"1.899\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#b-app1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\busca.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"1.899\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"b-app2\"> has data-start=\"3.316\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#b-app2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\busca.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"3.316\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"b-app3\"> has data-start=\"4.869\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#b-app3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\busca.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"4.869\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"b-voz0\"> has data-start=\"0.05\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#b-voz0",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\busca.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"0.05\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"b-voz1\"> has data-start=\"5.17\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#b-voz1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\busca.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"5.17\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"z-max\"> has data-start=\"0.1\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#z-max",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\cierre.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"0.1\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"c-fondo0\"> has data-start=\"0.05\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#c-fondo0",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\comida.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"0.05\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"c-cut0\"> has data-start=\"0.05\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#c-cut0",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\comida.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"0.05\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"c-app0\"> has data-start=\"0.3\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#c-app0",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\comida.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"0.3\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"c-app1\"> has data-start=\"2.286\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#c-app1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\comida.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"2.286\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"c-app2\"> has data-start=\"3.859\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#c-app2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\comida.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"3.859\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"c-app3\"> has data-start=\"5.1\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#c-app3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\comida.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"5.1\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"c-voz0\"> has data-start=\"0.05\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#c-voz0",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\comida.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"0.05\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"r-blur1\"> has data-start=\"0.05\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#r-blur1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\reto.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"0.05\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"r-blur2\"> has data-start=\"13.75\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#r-blur2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\reto.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"13.75\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"r-clip1\"> has data-start=\"0.05\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#r-clip1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\reto.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"0.05\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      },
+      {
+        "code": "nested_media_start_basis_ambiguous",
+        "severity": "warning",
+        "message": "<video id=\"r-clip2\"> has data-start=\"13.75\" inside a sub-composition. Nested media timing is local to its composition by default; a nonzero value can be confused with a legacy root-global timestamp.",
+        "selector": "#r-clip2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\zinedine\\Desktop\\flutter-projects-2026\\mis-proyectos\\fio_marketing\\videos\\reto_spider\\edicion_en\\compositions\\reto.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Keep data-start=\"13.75\" if it is composition-local. If this is a legacy root-global timestamp, add data-hf-media-start-basis=\"global\"; otherwise convert it to local time by subtracting the host start."
+      }
+    ],
+    "filesScanned": 7
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 2.499,
+        "selector": "#g-l0 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 260.48,
+          "top": 768,
+          "right": 491.27,
+          "bottom": 899,
+          "width": 230.79,
+          "height": 131
+        },
+        "containerSelector": "#g-l1 > span:nth-of-type(1)",
+        "text": "Only",
+        "fixHint": "Give each block its own zone, or mark intentional layering with data-layout-allow-overlap.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/gancho.html",
+        "bbox": {
+          "x": 260.48,
+          "y": 768,
+          "width": 230.79,
+          "height": 131
+        },
+        "firstSeen": 2.499,
+        "lastSeen": 2.499,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.499
+        ]
+      }
+    ],
+    "duration": 43.1,
+    "samples": [
+      2.394,
+      7.183,
+      11.972,
+      16.761,
+      21.55,
+      26.339,
+      31.128,
+      35.917,
+      40.706
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.394,
+      11.972,
+      21.55,
+      31.128,
+      40.706
+    ],
+    "checked": 10,
+    "passed": 10
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "_meta": {
+    "version": "0.8.150",
+    "latestVersion": "0.10.25",
+    "updateAvailable": true
+  }
+}

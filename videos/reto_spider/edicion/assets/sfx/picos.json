@@ -1,0 +1,74 @@
+{
+ "chime": {
+  "pico": 0.421,
+  "ataque": 0.413,
+  "dur": 2.5,
+  "db": -13.9
+ },
+ "click-soft": {
+  "pico": 0.075,
+  "ataque": 0.049,
+  "dur": 0.37,
+  "db": -7.9
+ },
+ "click": {
+  "pico": 0.075,
+  "ataque": 0.049,
+  "dur": 0.37,
+  "db": -7.9
+ },
+ "glitch-1": {
+  "pico": 0.818,
+  "ataque": 0.252,
+  "dur": 2.64,
+  "db": -0.7
+ },
+ "impact-bass-1": {
+  "pico": 1.956,
+  "ataque": 0.048,
+  "dur": 2.12,
+  "db": -0.5
+ },
+ "impact-bass-2": {
+  "pico": 2.066,
+  "ataque": 0.024,
+  "dur": 2.59,
+  "db": 0.0
+ },
+ "ping": {
+  "pico": 0.328,
+  "ataque": 0.32,
+  "dur": 1.32,
+  "db": -16.0
+ },
+ "pop": {
+  "pico": 0.122,
+  "ataque": 0.114,
+  "dur": 0.72,
+  "db": -3.2
+ },
+ "riser": {
+  "pico": 3.037,
+  "ataque": 2.374,
+  "dur": 10.03,
+  "db": -0.3
+ },
+ "sparkle": {
+  "pico": 0.03,
+  "ataque": 0.023,
+  "dur": 1.8,
+  "db": -6.3
+ },
+ "whoosh-short": {
+  "pico": 0.165,
+  "ataque": 0.125,
+  "dur": 0.57,
+  "db": -2.3
+ },
+ "whoosh": {
+  "pico": 0.165,
+  "ataque": 0.125,
+  "dur": 0.57,
+  "db": -2.3
+ }
+}

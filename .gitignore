@@ -1,0 +1,27 @@
+# Secretos
+.env
+.env.*
+
+# Local del editor / Claude
+.claude/
+
+# Dependencias y cachés
+node_modules/
+__pycache__/
+*.pyc
+
+# Salidas que se regeneran
+**/renders/
+**/snapshots/
+*.log
+instagram/destacadas/antigravity/salida.txt
+# Proyectos de edición por idioma: los genera construir.py desde edicion/
+videos/reto_spider/edicion_es/
+videos/reto_spider/edicion_en/
+
+# Clip de terceros (sin permiso para publicarlo) y todo lo que lo contiene
+videos/reto_spider/thom.wav
+videos/reto_spider/thom_transcripcion.json
+videos/reto_spider/edicion/assets/thom.mp4
+videos/reto_spider/edicion/assets/thom_blur.mp4
+videos/reto_spider/final/
